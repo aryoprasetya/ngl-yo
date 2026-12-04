@@ -1,11 +1,6 @@
 {
   "redirects": [
     {
-  "source": "/",
-  "destination": "/load",
-  "permanent": false
-    },
-    {
       "source": "/myanjem/home.html",
       "destination": "/home",
       "permanent": true
